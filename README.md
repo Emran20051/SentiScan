@@ -8,7 +8,9 @@ app_port: 7860
 pinned: false
 license: mit
 ---
+** Live Demo:** [Try SentiScan on Hugging Face Spaces](https://huggingface.co/spaces/Emran20051/SentiScan)
 
+> **Note:** The trained model weights (`model.safetensors`, ~256MB) are hosted on the [Hugging Face Space](https://huggingface.co/spaces/Emran20051/SentiScan) rather than in this repo due to GitHub's file size limits. To run locally, download the model file from the Space and place it in `app/model/`.
 # SentiScan — Movie Review Sentiment Analysis
 
 A sentiment analysis web app that classifies movie reviews as positive or negative, powered by a fine-tuned DistilBERT model.
